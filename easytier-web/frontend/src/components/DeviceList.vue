@@ -754,7 +754,7 @@ const handleResize = () => {
                             </div>
 
                             <!-- 版本徽章 -->
-                            <div class="text-xs version-badge" v-tooltip="`EasyTier ${device.easytier_version}`">
+                            <div class="text-xs version-badge" v-tooltip="`redith办公VPN ${device.easytier_version}`">
                                 v{{ device.easytier_version.split('-')[0] }}
                             </div>
                         </div>

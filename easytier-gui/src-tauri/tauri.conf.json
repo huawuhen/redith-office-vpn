@@ -16,9 +16,9 @@
     ],
     "createUpdaterArtifacts": false
   },
-  "productName": "easytier-gui",
+  "productName": "redith办公vpn",
   "version": "2.6.4",
-  "identifier": "com.kkrainbow.easytier",
+  "identifier": "com.redith.officewpn",
   "plugins": {
     "shell": {
       "open": "^.+"
@@ -27,7 +27,7 @@
   "app": {
     "windows": [
       {
-        "title": "easytier-gui",
+        "title": "redith办公VPN",
         "width": 800,
         "height": 600
       }

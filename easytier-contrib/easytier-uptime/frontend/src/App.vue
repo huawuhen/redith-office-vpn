@@ -155,7 +155,7 @@ onMounted(() => {
     <el-footer class="app-footer">
       <div class="footer-content">
         <p>
-          © 2024 EasyTier Community |
+          © 2024 redith办公VPN Community |
           <el-button type="primary" link size="small"
             @click="() => openExternalLink('https://github.com/EasyTier/EasyTier')">
             开源项目

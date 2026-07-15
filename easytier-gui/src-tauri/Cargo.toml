@@ -1,7 +1,7 @@
 [package]
-name = "easytier-gui"
+name = "redith-office-vpn"
 version = "2.6.4"
-description = "EasyTier GUI"
+description = "redith办公VPN GUI"
 authors = ["you"]
 edition.workspace = true
 

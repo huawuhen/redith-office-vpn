@@ -51,14 +51,14 @@
       </el-form-item>
 
       <el-form-item label="网络名称" prop="network_name" required>
-        <el-input v-model="form.network_name" placeholder="请输入EasyTier网络名称" maxlength="100" clearable>
+        <el-input v-model="form.network_name" placeholder="请输入redith办公VPN网络名称" maxlength="100" clearable>
           <template #prefix>
             <el-icon>
               <Connection />
             </el-icon>
           </template>
         </el-input>
-        <div class="form-tip">与 EasyTier 的 network name 一致，用于后端探活</div>
+        <div class="form-tip">与 redith办公VPN 的 network name 一致，用于后端探活</div>
       </el-form-item>
 
       <el-form-item label="网络密码" prop="network_secret" required>
@@ -70,7 +70,7 @@
             </el-icon>
           </template>
         </el-input>
-        <div class="form-tip">与 EasyTier 的 network secret 一致</div>
+        <div class="form-tip">与 redith办公VPN 的 network secret 一致</div>
       </el-form-item>
 
       <el-form-item label="最大网络数" prop="max_connections" required>

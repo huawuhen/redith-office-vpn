@@ -9,7 +9,7 @@
         返回
       </el-button>
       <h1>提交共享节点</h1>
-      <p class="subtitle">分享您的EasyTier节点，为社区贡献力量</p>
+      <p class="subtitle">分享您的redith办公VPN节点，为社区贡献力量</p>
     </div>
 
     <el-row :gutter="20" justify="center">
